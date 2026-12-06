@@ -20,6 +20,8 @@
 
 > This is a versatile tool designed to convert a wide variety of visual media formats into high-quality GIFs (with a hard 'G'), supporting TrueColor images. This utility excels in converting both still images and video files into GIFs, ensuring superior color fidelity and efficient processing.
 
+![AnythingToGif](docs/hero.svg)
+
 ## 🧭 Vision
 
 GIF is widely believed to be a 256-colour format. It is not — a GIF may carry many local colour
